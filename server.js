@@ -11,7 +11,13 @@ const app = express();
 
 app.use(helmet());
 app.use(cors({
-  origin: ["http://localhost:5173", "http://localhost:5174", "http://localhost:5175"],
+  origin: [
+    "http://localhost:5173",
+    "http://localhost:5174",
+    "http://localhost:5175",
+    "https://college-portal-frontend-git-main-himakshi-s-projects.vercel.app",
+    "https://college-portal-frontend-imdt4ni38-himakshi-s-projects.vercel.app"
+  ],
   credentials: true
 }));
 app.use(express.json());
